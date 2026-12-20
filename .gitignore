@@ -1,0 +1,78 @@
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# MLflow local tracking data
+mlruns/
+mlartifacts/
+
+# Generated model artifacts
+*.pkl
+*.joblib
+*.onnx
+*.pt
+*.pth
+*.h5
+*.model
+
+# Logs
+*.log
+logs/
+
+# Test and coverage output
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build and packaging
+build/
+dist/
+*.egg-info/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Local temporary files
+*.tmp
+*.swp
+
+
+# BRFSS raw dataset files
+data/raw/*.XPT
+data/raw/*.zip
+
+# Generated processed datasets
+data/processed/
+
+# Personal notes — never publish
+/1.txt
+/proj-doc.txt
+/K8s-AWS-infra-compair.txt
+/K8s-AWS-Azure-infra-compair.txt
+
+# Original codebook archive (extracted HTML is retained)
+/docs/reference/codebook23_llcp-v2-508.zip
