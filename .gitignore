@@ -76,3 +76,10 @@ data/processed/
 
 # Original codebook archive (extracted HTML is retained)
 /docs/reference/codebook23_llcp-v2-508.zip
+
+# Generated train/validation/test datasets
+data/splits/
+
+# MLflow local tracking database and artifacts
+mlflow.db*
+mlartifacts/*

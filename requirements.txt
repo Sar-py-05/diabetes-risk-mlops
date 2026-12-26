@@ -12,3 +12,4 @@ scikit-learn
 # Dataset and experiment utilities
 jupyter
 joblib
+mlflow==3.19.0

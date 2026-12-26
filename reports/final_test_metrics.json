@@ -1,0 +1,29 @@
+{
+    "model": "balanced_logistic_regression",
+    "model_artifact": "artifacts/models/baseline_logistic_regression.joblib",
+    "selection_dataset": "validation",
+    "evaluation_dataset": "test",
+    "classification_threshold": 0.6,
+    "selection_reason": "Selected from validation results, prioritizing slightly higher recall for the screening-oriented project objective.",
+    "test_records": 62774,
+    "features": 19,
+    "accuracy": 0.787411985854016,
+    "precision": 0.36551342714926566,
+    "recall": 0.6632471008028545,
+    "f1": 0.471296699813795,
+    "roc_auc": 0.8262643599533567,
+    "pr_auc": 0.4291503156403135,
+    "confusion_matrix": {
+        "true_negative": 43481,
+        "false_positive": 10325,
+        "false_negative": 3020,
+        "true_positive": 5948
+    },
+    "sklearn_version": "1.10.0",
+    "input_columns": 22,
+    "excluded_from_model": [
+        "_LLCPWT",
+        "_STSTR",
+        "_PSU"
+    ]
+}

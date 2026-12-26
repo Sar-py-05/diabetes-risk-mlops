@@ -1,0 +1,106 @@
+{
+    "experiment": "baseline_logistic_regression",
+    "generated_at_utc": "2026-12-24T14:40:40.235999+00:00",
+    "dataset": {
+        "training_records": 292944,
+        "validation_records": 62774,
+        "target_column": "target",
+        "model_features": [
+            "GENHLTH",
+            "PHYSHLTH",
+            "MENTHLTH",
+            "SEXVAR",
+            "_AGE80",
+            "EDUCA",
+            "INCOME3",
+            "BPHIGH6",
+            "TOLDHI3",
+            "CVDINFR4",
+            "CVDCRHD4",
+            "CVDSTRK3",
+            "ASTHMA3",
+            "CHCKDNY2",
+            "HAVARTH4",
+            "EXERANY2",
+            "SMOKE100",
+            "ALCDAY4",
+            "_BMI5"
+        ],
+        "excluded_from_model_features": [
+            "_LLCPWT",
+            "_STSTR",
+            "_PSU"
+        ]
+    },
+    "model": {
+        "algorithm": "LogisticRegression",
+        "max_iter": 1000,
+        "class_weight": "balanced",
+        "random_state": 42
+    },
+    "preprocessing": {
+        "numerical": [
+            "median_imputation",
+            "standard_scaling"
+        ],
+        "categorical": [
+            "most_frequent_imputation",
+            "one_hot_encoding"
+        ],
+        "unknown_categories": "ignore"
+    },
+    "evaluation": {
+        "dataset": "validation",
+        "classification_threshold": 0.5,
+        "metrics": {
+            "accuracy": 0.7338069901551598,
+            "precision": 0.31995348837209303,
+            "recall": 0.7670606601248885,
+            "f1_score": 0.45155573060259946,
+            "roc_auc": 0.826329300696131,
+            "pr_auc": 0.4289738401906278,
+            "confusion_matrix": [
+                [
+                    39185,
+                    14621
+                ],
+                [
+                    2089,
+                    6879
+                ]
+            ],
+            "classification_report": {
+                "0": {
+                    "precision": 0.9493870233076513,
+                    "recall": 0.7282645058171952,
+                    "f1-score": 0.8242532604122844,
+                    "support": 53806.0
+                },
+                "1": {
+                    "precision": 0.31995348837209303,
+                    "recall": 0.7670606601248885,
+                    "f1-score": 0.45155573060259946,
+                    "support": 8968.0
+                },
+                "accuracy": 0.7338069901551598,
+                "macro avg": {
+                    "precision": 0.6346702558398722,
+                    "recall": 0.7476625829710418,
+                    "f1-score": 0.637904495507442,
+                    "support": 62774.0
+                },
+                "weighted avg": {
+                    "precision": 0.859465082037347,
+                    "recall": 0.7338069901551598,
+                    "f1-score": 0.7710090598303038,
+                    "support": 62774.0
+                }
+            }
+        }
+    },
+    "software": {
+        "scikit_learn": "1.10.0"
+    },
+    "random_state": 42,
+    "model_artifact": "artifacts/models/baseline_logistic_regression.joblib"
+}
